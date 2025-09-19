@@ -1,0 +1,19 @@
+.grafic__container{
+    padding: 10px;
+    border-radius: 25px;
+    width: 95%;
+    max-width: 500px;
+}
+.grafic__filter{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    justify-content: end;
+}
+.filter-btn{
+    background: transparent;
+    color: rgb(114, 114, 114);
+    padding: 5px;
+    border: 2px solid white;
+    border-radius: 15px;
+}

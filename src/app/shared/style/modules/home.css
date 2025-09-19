@@ -1,0 +1,117 @@
+.container__card {
+    border-radius: 20px;
+    padding: 25px;
+    color: white;
+    margin-top: 1.5rem;
+    background: radial-gradient(circle at 5% 108%, #8b2be2 -35%, #180130 54%, #ff007a 117%);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    width: 90%;
+    max-width: 450px;
+    height: 250px;
+    justify-content: space-around;
+    display: flex;
+    flex-flow: column;
+    border: 3px solid #80808094;
+}
+
+.card__balance {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.card__nfc {
+    text-align: right;
+    padding: 15px;
+}
+
+.card__number {
+    margin-top: 50px;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.date__card {
+    font-size: 18px;
+}
+
+.date__card p {
+    font-size: 14px;
+    opacity: .7;
+}
+
+.card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 40px;
+}
+
+.btn__option {
+    display: flex;
+    width: 90%;
+    max-width: 450px;
+    margin-top: 15px;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.btn__box {
+    width: 24%;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+}
+
+.btn__box__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    color: #ffffffa6;
+    border-radius: 15px;
+    border: 3px solid #808080ad;
+}
+
+.table__title {
+    padding: 10px 0px 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.table__title p {
+    opacity: .7;
+}
+
+.data__transaction {
+    padding: 8px 3px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    text-align: left;
+}
+
+.data__transaction img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.transaction__title {
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    width: 50%;
+}
+
+.transaction__money {
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    text-align: right;
+}
+
+.data__transaction p {
+    font-size: 12px;
+    opacity: .7;
+}
